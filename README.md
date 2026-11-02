@@ -9,7 +9,7 @@
 [Schedule Page](https://github.com/users/JayanthBalan/projects/1)
 
 ## Yocto-Builder
-TBD
+[aeld-final](https://github.com/JayanthBalan/Custom-Linux-Kernel-Driver-for-SPI-Based-RFID-Integration.git)
 
 ## Target-Files
-TBD
+[aeld-final](https://github.com/JayanthBalan/Custom-Linux-Kernel-Driver-for-SPI-Based-RFID-Integration.git)
