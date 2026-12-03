@@ -1,4 +1,4 @@
-# final-project-JayanthBalan
+# Custom-Linux-Kernel-Driver-for-SPI-Based-RFID-Integration
 
 > This is the final project in Course 3 of the Advanced Embedded Linux Development Specialization.
 
